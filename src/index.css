@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg: hsl(250, 15%, 8%);
+    --color-surface: hsl(248, 10%, 15%);
+    --color-heading: hsl(251, 7%, 49%);
+    --color-text-primary: hsl(240, 7%, 92%);
+    --color-text-secondary: hsl(248, 5%, 33%);
+    --color-accent: hsl(126, 100%, 82%);
+    --color-strength-too-weak: hsl(0, 85%, 60%);
+    --color-strength-weak: hsl(25, 85%, 60%);
+    --color-strength-medium: hsl(42, 91%, 68%);
+}
+
+body {
+    font-family: 'JetBrains Mono', monospace;
+    padding-left: 17px;
+    padding-right: 17px;
+    background-color: var(--color-bg);
+}
+
+input[type="range"] {
+    width: 100%;
+    height: 8px;
+    border-radius: 0;
+    cursor: pointer;
+    appearance: none;
+    background-color: var(--color-bg);
+}
+
+input[type="range"]::-moz-range-progress {
+    background-color: var(--color-accent);
+    height: 8px;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    outline: none;
+}
+
+input[type="range"]:active::-moz-range-thumb {
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-accent);
+}
