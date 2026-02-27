@@ -175,14 +175,12 @@ const App = () => {
             <span className="mr-5 text-text-primary uppercase">
               {strengthLabel}
             </span>
-
-            vo 
             <div className="flex items-center gap-2.5">
               {/* од секој елемент од лејбл дивот, враќа нови дивови доколку бојата постои */}
               {strengthBars[strengthLabel].map((color:string, i:number) => ( 
                 <div
                   key={i}
-                  className={`w-2.5 h-7 border-2 transition-all duration-300 ease-in-out transform ${color ? 'scale-110 -translate-y-1' : 'scale-100 translate-y-0' }`}
+                  className={`w-2.5 h-7 border-2 transition-all duration-300 ease-in-out transform ${color ? 'scale-110' : 'scale-100' }`}
                   style={
                     color ? { backgroundColor: color, borderColor: color } : {}
                   }
